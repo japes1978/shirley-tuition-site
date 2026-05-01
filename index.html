@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shirley Boyce — Private Tuition</title>
+  <meta name="description" content="One-to-one private tuition with Shirley Boyce, an experienced teacher. £100 per hour. Online or in-person." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            ink: '#1f2a2e',
+            cream: '#f7f3ec',
+            sage: {
+              50:  '#f3f6f3',
+              100: '#e2ebe1',
+              200: '#c3d6c1',
+              400: '#7a9c78',
+              600: '#4f7a4d',
+              700: '#3e6240',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #f7f3ec; color: #1f2a2e; font-family: 'Inter', system-ui, sans-serif; }
+    h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.01em; }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Nav -->
+  <header class="absolute top-0 inset-x-0 z-10">
+    <div class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+      <a href="#top" class="font-display text-xl font-semibold text-ink">Shirley Boyce</a>
+      <nav class="hidden sm:flex gap-8 text-sm text-ink/80">
+        <a href="#about" class="hover:text-sage-700">About</a>
+        <a href="#tuition" class="hover:text-sage-700">Tuition</a>
+        <a href="#subjects" class="hover:text-sage-700">Subjects</a>
+        <a href="#contact" class="hover:text-sage-700">Contact</a>
+      </nav>
+      <a href="#contact" class="hidden sm:inline-block bg-sage-700 hover:bg-sage-600 text-cream text-sm font-medium px-4 py-2 rounded-full transition">Enquire</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-sage-100 via-cream to-cream"></div>
+    <div class="relative max-w-6xl mx-auto px-6 pt-36 pb-24 sm:pt-44 sm:pb-32 grid sm:grid-cols-5 gap-12 items-center">
+      <div class="sm:col-span-3">
+        <p class="text-sage-700 text-sm font-medium tracking-widest uppercase mb-4">Private Tuition · 1-to-1</p>
+        <h1 class="text-5xl sm:text-6xl font-semibold text-ink leading-[1.05]">
+          Patient, expert teaching that<br/>
+          <span class="text-sage-700">brings out the best</span> in every learner.
+        </h1>
+        <p class="mt-6 text-lg text-ink/75 max-w-xl">
+          I'm Shirley — a qualified teacher with [years]+ years in the classroom. I offer one-to-one tuition for [age groups], helping students build confidence, fill gaps, and prepare for exams.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4 items-center">
+          <a href="#contact" class="bg-sage-700 hover:bg-sage-600 text-cream font-medium px-6 py-3 rounded-full transition">Book a free intro chat</a>
+          <span class="text-ink/60 text-sm">£100 / hour · online or in person</span>
+        </div>
+      </div>
+      <div class="sm:col-span-2">
+        <div class="aspect-[4/5] bg-sage-200 rounded-2xl shadow-xl flex items-center justify-center text-sage-700/50 text-sm">
+          [Photo of Shirley]
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 sm:py-32">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl sm:text-5xl font-semibold mb-8">About Shirley</h2>
+      <div class="prose prose-lg max-w-none text-ink/80 leading-relaxed space-y-4">
+        <p>
+          I've been teaching for [X] years, working with students in [primary / secondary / sixth-form] settings across [region]. I hold a [PGDE / BEd / Masters] from [institution] and I'm registered with the [GTC Scotland / equivalent].
+        </p>
+        <p>
+          What I love about one-to-one tuition is that it lets me meet each student exactly where they are. Some need to rebuild confidence after a tough term; others are stretching for top grades. The plan is always built around the learner, never a generic syllabus.
+        </p>
+        <p>
+          Beyond teaching I [hobbies / interests / something human]. I work hard to make every session feel like an hour well spent — for the student, and for the parents footing the bill.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tuition / Pricing -->
+  <section id="tuition" class="bg-sage-50 py-24 sm:py-32">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl sm:text-5xl font-semibold mb-4">How tuition works</h2>
+        <p class="text-ink/70 max-w-2xl mx-auto">Clear, straightforward, no hidden extras.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-8 shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-sage-100 flex items-center justify-center text-sage-700 font-semibold mb-4">1</div>
+          <h3 class="text-xl font-semibold mb-2">Free intro chat</h3>
+          <p class="text-ink/70">A 15-minute call to understand the student, the goal, and whether we're a good fit.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-sage-100 flex items-center justify-center text-sage-700 font-semibold mb-4">2</div>
+          <h3 class="text-xl font-semibold mb-2">A tailored plan</h3>
+          <p class="text-ink/70">I map out the topics, pace, and stretch goals — agreed with you and the student before we start.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-sage-100 flex items-center justify-center text-sage-700 font-semibold mb-4">3</div>
+          <h3 class="text-xl font-semibold mb-2">Weekly sessions</h3>
+          <p class="text-ink/70">One hour, online or in person. You get a short summary after each session so progress is always visible.</p>
+        </div>
+      </div>
+
+      <div class="mt-16 bg-ink text-cream rounded-2xl p-10 sm:p-14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-8">
+        <div>
+          <p class="text-sage-200 text-sm uppercase tracking-widest mb-2">Standard rate</p>
+          <p class="text-5xl sm:text-6xl font-display font-semibold">£100<span class="text-2xl text-cream/70 font-sans font-normal"> / hour</span></p>
+          <p class="mt-3 text-cream/75 max-w-md">Online via Zoom or in person within [Glasgow / Lanarkshire]. Block bookings of 10+ sessions discounted on request.</p>
+        </div>
+        <a href="#contact" class="shrink-0 bg-cream text-ink hover:bg-white font-medium px-6 py-3 rounded-full transition">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subjects -->
+  <section id="subjects" class="py-24 sm:py-32">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl sm:text-5xl font-semibold mb-12 text-center">Subjects &amp; levels</h2>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="border border-ink/10 rounded-2xl p-8 hover:border-sage-400 transition">
+          <h3 class="text-xl font-semibold mb-3">[Subject 1]</h3>
+          <p class="text-ink/70">[Levels supported, e.g. National 5, Higher, Advanced Higher / GCSE / A-level — short blurb on Shirley's specialism.]</p>
+        </div>
+        <div class="border border-ink/10 rounded-2xl p-8 hover:border-sage-400 transition">
+          <h3 class="text-xl font-semibold mb-3">[Subject 2]</h3>
+          <p class="text-ink/70">[Levels supported and short blurb.]</p>
+        </div>
+        <div class="border border-ink/10 rounded-2xl p-8 hover:border-sage-400 transition">
+          <h3 class="text-xl font-semibold mb-3">[Subject 3]</h3>
+          <p class="text-ink/70">[Levels supported and short blurb.]</p>
+        </div>
+        <div class="border border-ink/10 rounded-2xl p-8 hover:border-sage-400 transition">
+          <h3 class="text-xl font-semibold mb-3">Exam preparation</h3>
+          <p class="text-ink/70">Past-paper practice, technique work, and structured revision plans for [exam boards relevant to Shirley].</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="bg-cream py-24 sm:py-32 border-y border-ink/5">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl sm:text-5xl font-semibold mb-12 text-center">What parents and students say</h2>
+      <div class="space-y-10">
+        <figure class="bg-white rounded-2xl p-8 shadow-sm">
+          <blockquote class="text-xl font-display text-ink/85 leading-relaxed">
+            "[Genuine quote from a parent or student. Shirley to provide 1–3 short testimonials.]"
+          </blockquote>
+          <figcaption class="mt-4 text-sm text-ink/60">— [Parent / Student name], [context]</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl p-8 shadow-sm">
+          <blockquote class="text-xl font-display text-ink/85 leading-relaxed">
+            "[Second testimonial.]"
+          </blockquote>
+          <figcaption class="mt-4 text-sm text-ink/60">— [Parent / Student name], [context]</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 sm:py-32">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="text-4xl sm:text-5xl font-semibold mb-4">Let's talk</h2>
+      <p class="text-lg text-ink/70 mb-10 max-w-xl mx-auto">
+        Whether you'd like to book in or just have a question, drop me a line and I'll get back to you within 24 hours.
+      </p>
+      <div class="grid sm:grid-cols-2 gap-4 max-w-xl mx-auto">
+        <a href="mailto:[email@example.com]" class="bg-sage-700 hover:bg-sage-600 text-cream font-medium px-6 py-4 rounded-2xl transition">
+          [email@example.com]
+        </a>
+        <a href="tel:[+44...]" class="bg-ink hover:bg-ink/90 text-cream font-medium px-6 py-4 rounded-2xl transition">
+          [+44 ...]
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-ink/10">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-ink/60">
+      <p>© <span id="year"></span> Shirley Boyce · Private Tuition</p>
+      <p>Based in [location] · Online tuition worldwide</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
